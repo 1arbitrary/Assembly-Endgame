@@ -1,78 +1,151 @@
-# React + TypeScript + Vite
+# 🧠 Assembly: Endgame
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<p align="center">
+  <img src="./src/favicon.jpg" width="200"/>
+</p>
 
-Currently, two official plugins are available:
+**Assembly: Endgame** is a programming-themed word guessing game built with **React and TypeScript**.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Your mission is simple:
 
-## React Compiler
+Guess the secret word before **Assembly takes over the programming world**.
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+You have **8 attempts**.
+Each incorrect guess eliminates a programming language.
 
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
+Lose them all… and Assembly wins.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🎮 Gameplay
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- Guess the hidden word letter by letter
+- Correct letters reveal their position in the word
+- Incorrect guesses eliminate a programming language
+- Lose all languages → **Game Over**
+- Guess the word before that → **Victory**
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+Think **Hangman**, but the casualties are programming languages.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+---
 
+## 🖼 Screenshots
+
+### Game Start
+
+![Game Start](./src/assets/start.png)
+
+### Victory Screen
+
+![Victory](./src/assets/win.png)
+
+### Game Over
+
+![Game Over](./src/assets/lose.png)
+
+---
+
+## ⚙️ Tech Stack
+
+- **React**
+- **TypeScript (TSX)**
+- **Rspack**
+
+---
+
+# 📦 Using npm
+
+Install dependencies:
+
+```bash
+npm install
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+Start the development server:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+npm run dev
 ```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+Preview the production build locally:
+
+```bash
+npm run preview
+```
+
+---
+
+# ⚡ Using Bun
+
+Install dependencies:
+
+```bash
+bun install
+```
+
+Run the development server:
+
+```bash
+bun run dev
+```
+
+Build the project:
+
+```bash
+bun run build
+```
+
+Preview the build:
+
+```bash
+bun run preview
+```
+
+---
+
+## 💡 Project Idea
+
+The game is inspired by classic word-guessing games like **Hangman**, but with a programming twist.
+
+Instead of a stick figure, programming languages are progressively eliminated.
+
+Guess the word before **Assembly becomes the only language left standing**.
+
+---
+
+## 🔮 Future Improvements
+
+Planned ideas for expanding the project:
+
+- ⏱ **Timed Guess Mode**
+  Add a countdown timer that forces players to guess the word within a limited time.
+
+- 🎊 **Anti-Confetti Animation on Loss**
+  Instead of celebration, trigger a playful “anti-confetti” effect when the player loses.
+
+- 💬 **Dynamic Status Messages**
+  Display contextual messages when players guess letters correctly.
+
+- 📚 **Word Categories**
+  Add categories such as Programming, Technology, and General vocabulary.
+
+- 🎨 **Theme Toggle**
+  Support both light and dark mode.
+
+- 📊 **Score Tracking**
+  Track wins, losses, and streaks.
+
+- 📱 **Improved Mobile UI**
+  Optimize layout and controls for smaller screens.
+
+---
+
+## 📜 License
+
+MIT License
